@@ -1,0 +1,11 @@
+PULSE v0.3 - intégration Intervals.icu (bêta)
+
+IMPORTANT : Netlify Drop ne déploie pas les fonctions serveur. Déployer ce projet avec Netlify CLI ou un dépôt Git relié à Netlify.
+
+Netlify CLI : installer Node.js, puis dans le dossier décompressé : npm install -g netlify-cli ; netlify login ; netlify deploy --prod --dir . --functions netlify/functions
+
+Dans PULSE > Mon profil, saisir la clé API personnelle Intervals.icu (Developer Settings), puis tester. La clé reste en mémoire pour la session, pas dans le fichier ni le stockage local. Ne jamais la partager dans un chat.
+
+Import activités 30 jours ; tentative d’import des records depuis la courbe de puissance ; envoi des séances programmées de la semaine via events/bulk upsert. Tester avec une séance avant un envoi massif.
+
+Le coaching adaptatif automatisé n’est pas encore développé. La connexion nécessite un test réel avec le compte de l’utilisateur.
