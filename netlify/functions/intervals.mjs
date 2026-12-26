@@ -13,6 +13,7 @@ export async function handler(event){
  switch(action){
  case 'profile':path=base;break;
  case 'activities':if(!validDate(input.oldest)||!validDate(input.newest))return response(400,{error:'Dates invalides'});path=base+'/activities?oldest='+input.oldest+'&newest='+input.newest;break;
+ case 'wellness':if(!validDate(input.oldest)||!validDate(input.newest))return response(400,{error:'Dates invalides'});path=base+'/wellness?oldest='+input.oldest+'&newest='+input.newest;break;
  case 'power':path=base+'/power-curves?curves=all&type=Ride';break;
  case 'upsert':
   if(!Array.isArray(input.events)||input.events.length>30||!input.events.length)return response(400,{error:'1 à 30 séances requises'});

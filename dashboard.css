@@ -1,0 +1,24 @@
+body{color:#182340;background:linear-gradient(135deg,#e4ecff,#f6f2ec 55%,#e9e4fb) fixed;min-height:100vh}
+.app{max-width:1150px;margin:0 0 0 100px;background:none;padding:22px 16px}
+#side{position:fixed;left:12px;top:12px;bottom:12px;width:76px;background:#ffffffd9;border-radius:20px;display:flex;flex-direction:column;gap:6px;padding:10px;z-index:5}
+#side button{border:0;background:none;border-radius:12px;padding:9px 2px;font:600 11px system-ui;color:#66708c}
+#side button i{display:block;font-style:normal;font-size:18px}
+#side button.on{background:#2f6bff;color:#fff}
+body:not(.in-pulse) #nav,body:not(.in-pulse) footer{display:none}
+body.in-pulse section.active{background:#ffffffd9;border-radius:20px;padding:4px 16px 16px}
+.d-k{font:600 11px ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:#66708c}
+.d-title{font-size:30px;margin:6px 0 16px}
+.d-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;grid-auto-flow:dense}
+.d-card{background:#ffffffd0;border:1px solid #fff;border-radius:20px;padding:16px;box-shadow:0 8px 28px #2a3b7a14;min-width:0}
+.d-w2{grid-column:span 2}.d-w3{grid-column:span 3}.d-tall{grid-row:span 2}
+.d-dark{background:linear-gradient(160deg,#18265c,#4a3d99);color:#fff;border:0}
+.d-h{display:flex;justify-content:space-between;font-size:13px;gap:6px}.d-h em{font-style:normal;opacity:.65;font-size:11px}
+.d-big{font-size:42px;font-weight:300;margin-top:10px}.d-big small{font-size:13px;color:inherit;opacity:.6}
+.d-card p{font-size:12px;opacity:.8}
+.d-bars{display:flex;align-items:flex-end;gap:6px;height:100px;margin-top:12px}
+.d-bars div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.d-bars i{width:100%;background:#2f6bff;border-radius:5px 5px 2px 2px}.d-bars span{font-size:10px;opacity:.6;margin-top:4px}
+.d-card svg{display:block;width:100%;height:90px;margin-top:10px}.d-card svg.d-ring{height:150px}
+.d-row{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:9px 0;border-bottom:1px solid #8892b033}.d-row b{text-align:right}
+@media(max-width:900px){.d-grid{grid-template-columns:1fr 1fr}.d-w3{grid-column:span 2}}
+@media(max-width:620px){#side{top:auto;left:8px;right:8px;bottom:8px;width:auto;flex-direction:row}#side button{flex:1}.app{margin:0;padding:18px 12px 100px}.d-grid{grid-template-columns:1fr}.d-w2,.d-w3{grid-column:auto}.d-tall{grid-row:auto}}
